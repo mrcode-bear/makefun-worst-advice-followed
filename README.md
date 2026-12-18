@@ -11,3 +11,5 @@ python3 main.py
 ```
 
 Writes the line to `/output/entry.txt`.
+[![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/mrcode-bear/makefun-worst-advice-followed/rank.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/leaderboard)
+[![reward](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/mrcode-bear/makefun-worst-advice-followed/reward.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
